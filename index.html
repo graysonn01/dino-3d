@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Chrome Dino</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="hud">
+        <div id="score">00000</div>
+        <div id="hi-score"></div>
+        <div id="message" class="visible">Press Space to start</div>
+        <div id="game-over" class="hidden">
+          <p>GAME OVER</p>
+          <p id="final-score"></p>
+          <p class="hint">Press Space to restart</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
